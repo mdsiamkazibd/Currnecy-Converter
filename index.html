@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/css/flag-icons.min.css" />
+</head>
+<body>
+    <main>
+       
+        <h1>Currency Converter</h1>
+        <div id="container">
+            <p>Input Your Value</p>
+            <input type="text" placeholder="Input your value" value="1">
+            <div class="selector">
+                <div class="from">
+                   <img src="https://flagsapi.com/US/flat/64.png" />
+                  <select name="from">
+                   
+                  </select>
+                </div>
+                  <i class="fa fa-exchange" style="font-size:20px"></i>
+                <div class="to">
+                    
+                 <img src="https://flagsapi.com/BD/flat/64.png" />
+                 <select name="to">
+                   
+                   </select>
+                </div>
+                
+            </div>
+            <div class="msg">
+                    <p class="rate"></p>
+                    <p class="result"></p>
+            </div>
+            
+            <button class="submit">Submit</button>
+        </div>
+     
+    </main>
+    <script src="app.js"></script>
+    
+</body>
+</html>
